@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heartonme.com.tr/sitemap.xml
+
+# Site summary written for language models: https://heartonme.com.tr/llms.txt
+# About the build: https://heartonme.com.tr/humans.txt

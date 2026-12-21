@@ -1,0 +1,31 @@
+# HeartOnMe (Türkçe)
+
+> Gerçekten yüz yüze tanışmak isteyen yetişkinler için bir tanışma uygulaması.
+> Merhaba demek için bir kalp gönderirsin, yapay zekâ konuşmana yardım eder, sonra
+> bir yer ve saatte anlaşır, buluşur ve kodlarınızı paylaşarak buluşmayı kapatırsınız
+> — kalplerini böyle geri alırsın.
+
+HeartOnMe, bitmeyen yazışmalar yerine yüz yüze buluşma üzerine kuruludur. Kalpler
+(buluşma kredileri) para birimidir: bir buluşma oluşturmak bir kredi kullanır, buluştuğunuzu
+onaylamak onu geri verir ve üstüne eşleşmenin sana verdiği tüm kalpleri de eklenir.
+Web uygulaması telefonda veya bilgisayarda tarayıcıda çalışır; bir de Android uygulaması
+vardır. Üyeler 18 yaş veya üzerinde olmalıdır. Bu site, heartonme.com adresindeki İngilizce
+sitenin Türkçe sürümüdür.
+
+## Sayfalar
+
+- [Ana sayfa](https://heartonme.com.tr/): HeartOnMe'nin kısa özeti, ilk kalpten ilk buluşmaya.
+- [Web Uygulaması](https://heartonme.com.tr/web-app.html): tarayıcıdan gerçek buluşmalar planla — puanla, eşleş, yer ve saatte anlaş, kodla onayla.
+- [Nasıl çalışır](https://heartonme.com.tr/how-it-works.html): tüm adımlar ayrıntılı — keşfet, eşleş, yapay zekâ sohbeti, planla, kredi hediye et, buluş, ödüller.
+- [Hakkımızda](https://heartonme.com.tr/about.html): ürünün amacı ve kimler için yapıldığı.
+- [Yardım](https://heartonme.com.tr/help.html): krediler, sesli tanıtımlar, eşleşme, güvenlik, yapay zekâ sohbet yardımı ve VIP hakkında SSS.
+- [İletişim](https://heartonme.com.tr/contact.html): ekibe nasıl ulaşılır — her şey web uygulamasındaki Güvenlik Merkezi üzerinden.
+- [Yaş Politikası](https://heartonme.com.tr/age-policy.html): HeartOnMe yalnızca 18 yaş ve üzeri yetişkinler içindir.
+- [Gizlilik Politikası](https://heartonme.com.tr/privacy.html): hangi kişisel verilerin toplandığı, neden, kimlerle paylaşıldığı ve üyelerin hakları.
+
+## İsteğe bağlı
+
+- [Web uygulamasını aç](https://heartonme.com/app/): ürünün kendisi, giriş gerektirir.
+- [Google Play'deki Android uygulaması](https://play.google.com/store/apps/details?id=com.heartonme.app): aynı ürün, Android uygulaması olarak.
+- [İngilizce site](https://heartonme.com/): the English version of this site.
+- [Site haritası](https://heartonme.com.tr/sitemap.xml): tüm sayfaların makine tarafından okunabilir listesi.
