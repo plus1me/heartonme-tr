@@ -1,16 +1,41 @@
 # HeartOnMe (Türkçe)
 
-> Gerçekten yüz yüze tanışmak isteyen yetişkinler için bir tanışma uygulaması.
-> Merhaba demek için bir kalp gönderirsin, yapay zekâ konuşmana yardım eder, sonra
-> bir yer ve saatte anlaşır, buluşur ve kodlarınızı paylaşarak buluşmayı kapatırsınız
-> — kalplerini böyle geri alırsın.
+> Bitmeyen yazışmalar yerine gerçek buluşma isteyen yetişkinler için bir tanışma
+> uygulaması. Eşleşirsiniz, ilk buluşmanızı halka açık bir yerde – kafe, bar ya da
+> restoranda – planlarsınız, yüz yüze buluşursunuz ve HoM kodlarınızı paylaşarak
+> buluşmayı kapatırsınız. Kalplerini böyle geri alırsın.
 
-HeartOnMe, bitmeyen yazışmalar yerine yüz yüze buluşma üzerine kuruludur. Kalpler
-(buluşma kredileri) para birimidir: bir buluşma oluşturmak bir kredi kullanır, buluştuğunuzu
-onaylamak onu geri verir ve üstüne eşleşmenin sana verdiği tüm kalpleri de eklenir.
-Web uygulaması telefonda veya bilgisayarda tarayıcıda çalışır; bir de Android uygulaması
-vardır. Üyeler 18 yaş veya üzerinde olmalıdır. Bu site, heartonme.com adresindeki İngilizce
-sitenin Türkçe sürümüdür.
+HeartOnMe yüz yüze buluşma üzerine kuruludur. Kalpler (buluşma kredileri) para
+birimidir: bir buluşma oluşturmak bir kalp kullanır, buluşmayı yüz yüze kapatmak
+onu geri verir ve üstüne eşleşmenin buluşmaya koyduğu tüm kalpler de eklenir. Web
+uygulaması telefonda veya bilgisayarda tarayıcıda çalışır; Google Play'de bir de
+Android uygulaması vardır. Üyeler 18 yaş veya üzerinde olmalıdır. HeartOnMe,
+Berlin'de Plus1me UG tarafından geliştirilir. Bu site heartonme.com'un Türkçe
+sürümüdür; Almanca sürümü heartonme.de adresindedir.
+
+Temel fikirler:
+
+- **İlk buluşma halka açık bir yerde** — haritadan bir kafe, bar ya da restoran
+  seç, en az 24 saat sonrası için gün ve saat öner; eşleşmen tek dokunuşla kabul
+  eder.
+- **Kalpler** — bir buluşma oluşturmak 1 kalp kullanır; eşleşmen ilgisini
+  göstermek için daha fazla hediye edebilir. Buluşmayı yüz yüze kapattığınızda
+  onun koyduğu her şey sana geçer.
+- **Sesli yanıt** — her profilde fotoğraflar ve 15 saniyelik bir sesli yanıt
+  vardır; buluşmadan önce birinin sesini duyarsın.
+- **Üç puan** — beğenmeden önce Görünüş, Kişilik ve Yaşam tarzını 1'den 10'a
+  puanlarsın; eşleşmeden sonra birbirinizin puanlarını görürsünüz.
+- **Yapay zekâ sohbet yardımı** — eğlenceli, sıcak, flörtöz, romantik, kısa ya
+  da meraklı gibi tarzlarda yanıt önerileri. Senin dokunuşun olmadan hiçbir şey
+  gönderilmez.
+- **HoM kodu** — her kişinin 9 haneli bir kodu vardır. Kodları masada
+  paylaşmak buluşmayı kapatır.
+- **Adil ve güvenli** — eşleşmen gelmezse buluşma yerinde "Katılmadı"ya
+  dokunursun ve kalplerin geri gelir; gelmeyenlerin güven puanı düşer.
+- **Ödüller** — kapatılan her buluşma 1 hafta VIP, her 2. buluşma 1 ekstra kalp
+  kazandırır.
+- **VIP** — ücretli bir seviye: seni kimin beğendiğini gör ve günde daha fazla
+  yapay zekâ önerisi al.
 
 ## Sayfalar
 
